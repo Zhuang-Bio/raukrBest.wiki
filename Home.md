@@ -24,7 +24,7 @@ Here you will know how I develop this package.
 
 #In Terminal, add the URL for the remote repository where your local repository will be pushed.
 
-```git remote add origin https://github.com/Zhuang-Bio/RaukRtestPackage.git```
+```git remote add origin https://github.com/Zhuang-Bio/raukrBest.git```
 
 ```git remote -v```
 
