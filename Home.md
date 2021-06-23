@@ -34,10 +34,10 @@ Here you will know how I develop this package.
 
 
 
-git clone git@github.
-git status
-git add file
-git commit
-git push
-Go to Pull requests
+git clone git@github url.
+git status # Check everything
+git add file #
+git commit # make the comment
+git push # push everything back
+Go to Pull requests # request updates from the owner
 
