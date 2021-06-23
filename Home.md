@@ -35,3 +35,9 @@ Here you will know how I develop this package.
 
 
 git clone git@github.
+git status
+git add file
+git commit
+git push
+Go to Pull requests
+
